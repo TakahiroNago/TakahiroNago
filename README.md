@@ -140,7 +140,7 @@ AIが業務内容の依頼文を分析してワークフロー（実行計画）
 
 ### [SVG App](https://github.com/TakahiroNago/svg-app) / [Webフロントエンド](https://github.com/TakahiroNago/svg-web) / [デモ（ブラウザ内変換）](https://svg.art-full-stack.com/)
 
-ラスター画像をSVGに変換するWebアプリケーションです。C++20とOpenCVで実装した変換エンジンを、ブラウザ内のWebAssemblyと、Go REST APIからgRPC経由で呼び出すサーバー側の、2つの経路から利用できる構成にしています。
+ラスター画像をSVGに変換するWebアプリケーションです。C++20とOpenCVで実装した変換エンジンを、ブラウザ内のWebAssemblyと、Go REST APIからgRPC経由で呼び出すサーバー側の、2つの経路から利用できる構成にしています。サーバー側変換のAWS版は2026年12月に公開を終了しており、AWSに関する項目は公開していたときの構成です。
 
 - C++20・OpenCVによる減色（Lab色空間でのk-means）、輪郭抽出、SVG生成
 - 変換コアをCLIから分離し、WebAssemblyとgRPCサーバーで共通利用
