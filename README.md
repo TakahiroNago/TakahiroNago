@@ -42,9 +42,9 @@
 - [tauri-apps/wry #1952](https://github.com/tauri-apps/wry/pull/1952)：`set_bounds` / `bounds` の座標の扱いをmacOSとLinuxについて実測し、APIドキュメントに追記（PR、**マージ済み** 2026年11月24日）
 - [tauri-apps/wry #1954](https://github.com/tauri-apps/wry/pull/1954)：macOSで親ビューの座標系が上下反転（flipped）している場合に `WebView::bounds` が誤った位置を返す問題の修正（PR、**マージ済み** 2026年11月25日）
 - [rust-windowing/winit #4921](https://github.com/rust-windowing/winit/pull/4921)：Windowsで対応するキー入力がない `WM_DEADCHAR` を受け取るとパニックする問題の修正。[tauri-apps/tao #1448](https://github.com/tauri-apps/tao/pull/1448) と同じ修正をwinitに適用（PR、**マージ済み** 2026年12月21日）
+- [tauri-apps/tao #1485](https://github.com/tauri-apps/tao/pull/1485)：Windowsでイベントループ内部のウィンドウに `WM_CLOSE` が送られると破棄され、イベントループが終了できなくなる問題の修正（PR、**マージ済み** 2026年12月22日）
 - [tauri-apps/wry #1924](https://github.com/tauri-apps/wry/pull/1924)：Windowsで `WM_SETFOCUS` 時のWebViewへのフォーカス移動を遅延させる修正（PR、レビュー中）
 - [emilk/egui #9319](https://github.com/emilk/egui/pull/9319)：Windowsでウィンドウのリサイズ中にIMEの変換が中断される問題の修正（PR、レビュー中）
-- [tauri-apps/tao #1485](https://github.com/tauri-apps/tao/pull/1485)：Windowsでイベントループ内部のウィンドウに `WM_CLOSE` が送られると破棄され、イベントループが終了できなくなる問題の修正（PR、レビュー中）
 - [MicrosoftEdge/WebView2Feedback #5799](https://github.com/MicrosoftEdge/WebView2Feedback/issues/5799)：同一プロセス内の2つのWebView2ウィンドウを切り替えるとIMEの変換候補UIが画面左上へ外れる不具合の報告（Issue、対応待ち）
 
 ## 技術スタック
