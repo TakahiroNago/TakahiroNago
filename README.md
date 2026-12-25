@@ -6,7 +6,7 @@
 
 2026年11月からは、地域の商店街の組合から個人で受注したスタンプラリーのWebアプリを、要件のすり合わせから本番運用まで1名で担当しています（2026年12月運用予定）。
 
-個人開発では、AIの提案を人間の承認と監査ログのもとで実行するセキュリティ管理プラットフォーム（SecureFlow AI）をはじめ、Next.js・PostgreSQLによる認証・権限管理を備えたWebアプリケーション、Go・gRPCによるAPI、Go・MySQLによるゲームバックエンドAPI、Rust・PostgreSQLによる入金消込API、C++画像処理エンジンのWebAssembly / gRPCからの利用、AWSへのデプロイ・監視まで取り組んでいます。LLMアプリケーション向けの入出力検査ライブラリ（llm-inspect）をRustで開発してv0.1.0をcrates.ioに公開し、Tauri本体、TauriのWebViewライブラリであるwry、RustのGUIライブラリeguiに提出した修正PRがマージされています（2026年11月）。
+個人開発では、AIの提案を人間の承認と監査ログのもとで実行するセキュリティ管理プラットフォーム（SecureFlow AI）をはじめ、Next.js・PostgreSQLによる認証・権限管理を備えたWebアプリケーション、Go・gRPCによるAPI、Go・MySQLによるゲームバックエンドAPI、Rust・PostgreSQLによる入金消込API、C++画像処理エンジンのWebAssembly / gRPCからの利用、AWSへのデプロイ・監視まで取り組んでいます。LLMアプリケーション向けの入出力検査ライブラリ（llm-inspect）をRustで開発してv0.1.0をcrates.ioに公開し、Tauri本体、TauriのWebViewライブラリであるwry、RustのGUIライブラリegui、ウィンドウライブラリのwinitとtaoに提出した修正PRがマージされています（2026年11月〜12月）。
 
 関心領域：AI機能を安全に組み込むシステム開発、AI機能のセキュリティ、Rustによる開発とOSSへの参加。
 
@@ -45,6 +45,8 @@
 - [tauri-apps/tao #1485](https://github.com/tauri-apps/tao/pull/1485)：Windowsでイベントループ内部のウィンドウに `WM_CLOSE` が送られると破棄され、イベントループが終了できなくなる問題の修正（PR、**マージ済み** 2026年12月22日）
 - [tauri-apps/wry #1924](https://github.com/tauri-apps/wry/pull/1924)：Windowsで `WM_SETFOCUS` 時のWebViewへのフォーカス移動を遅延させる修正（PR、レビュー中）
 - [emilk/egui #9319](https://github.com/emilk/egui/pull/9319)：Windowsでウィンドウのリサイズ中にIMEの変換が中断される問題の修正（PR、レビュー中）
+- [rust-windowing/winit #4938](https://github.com/rust-windowing/winit/pull/4938)：Windowsで `Window::surface_position` が常に `(0, 0)` を返す問題の修正（PR、レビュー中）
+- [hoodie/notify-rust #300](https://github.com/hoodie/notify-rust/issues/300)：Windowsで通知を表示するたびにハンドルが約3個残り、解放されない不具合（4.18.0以降）の計測結果つきの報告（Issue、対応待ち）
 - [MicrosoftEdge/WebView2Feedback #5799](https://github.com/MicrosoftEdge/WebView2Feedback/issues/5799)：同一プロセス内の2つのWebView2ウィンドウを切り替えるとIMEの変換候補UIが画面左上へ外れる不具合の報告（Issue、対応待ち）
 
 ## 技術スタック
